@@ -1,0 +1,7 @@
+library(copulavine)
+set.seed(7321)
+root <- rnorm(300)
+data <- cbind(root, sales = exp(root + rnorm(300)), lag = -root + rnorm(300))
+model <- fit_vine(data[1:250, ])
+mean(vine_log_density(model, data[251:300, ]))
+draw_vine(model, 3, given = 1)

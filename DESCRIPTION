@@ -1,0 +1,12 @@
+Package: copulavine
+Type: Package
+Title: Three-Variable Gaussian Pair Copulas
+Version: 0.1.0
+Authors@R: person("Vishal", "Ranaut", role = c("aut", "cre"),
+    email = "49563231+vishalranaut@users.noreply.github.com")
+Description: Fit a Gaussian vine to three continuous variables and simulate the other two given the first.
+    The first column is the root. Two marginal pair correlations and one conditional correlation parameterize the joint density.
+License: Apache License (== 2.0)
+Encoding: UTF-8
+Depends: R (>= 4.2.0)
+Imports: stats
