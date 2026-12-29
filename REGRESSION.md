@@ -17,3 +17,7 @@ Generate two responses with shared residual noise after subtracting the root. Ex
 ## Monotone changes
 
 Exponentiate one column of a modest continuous fixture without introducing ties. Refit and compare the rank-based association estimates.
+
+## Simulation reproducibility
+
+Reset the random seed before each of two equally sized conditional draws. Compare all rows and verify both output columns.
