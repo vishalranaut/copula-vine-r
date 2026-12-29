@@ -9,3 +9,7 @@ Fit strongly positively associated synthetic columns. Simulate at low and high r
 ## Independent margins
 
 Generate three independent continuous samples of length 5000. Examine the fitted pair correlations for large departures from zero before relying on the density.
+
+## Conditional association
+
+Generate two responses with shared residual noise after subtracting the root. Expect positive residual dependence in simulations at a fixed root.
