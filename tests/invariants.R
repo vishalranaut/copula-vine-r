@@ -20,3 +20,9 @@ z <- apply(x[1:3000,], 2, function(y) qnorm(rank(y) / 3001))
 expected <- -.5 * (log(det(sigma)) + rowSums((z %*% (solve(sigma) - diag(3))) * z))
 stopifnot(max(abs(expected - vine_log_density(fit, x[1:3000,]))) < 1e-8,
           inherits(try(fit_vine(matrix(1, 10, 3)), silent = TRUE), "try-error"))
+
+named <- x
+colnames(named) <- c("root", "left", "right")
+single <- draw_vine(fit_vine(named), 1, given = max(named[, 1]) + 1)
+stopifnot(identical(dim(single), c(1L, 3L)), identical(colnames(single), colnames(named)),
+          all(is.finite(single)), single[1, 1] == max(named[, 1]) + 1)
