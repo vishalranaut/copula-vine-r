@@ -13,3 +13,7 @@ Generate three independent continuous samples of length 5000. Examine the fitted
 ## Conditional association
 
 Generate two responses with shared residual noise after subtracting the root. Expect positive residual dependence in simulations at a fixed root.
+
+## Monotone changes
+
+Exponentiate one column of a modest continuous fixture without introducing ties. Refit and compare the rank-based association estimates.
